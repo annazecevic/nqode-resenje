@@ -1,0 +1,8 @@
+{
+  "limits_eur": {
+    "meal": 30.0,
+    "client_meal": 80.0,
+    "accommodation_per_night": 120.0,
+    "purchase_without_review": 200.0
+  }
+}
