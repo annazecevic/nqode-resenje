@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The document contains only alcohol (Draft beer 0.5 l, Plum brandy 0.03 l), which the policy does not reimburse."
+2,software,480.00,MANUAL_REVIEW,The purchase of 480.00 EUR is over the 200.00 EUR limit for automatic approval. Check that it was needed and agreed in advance.
+3,accommodation,110.00,APPROVED,The price per night is within the 120.00 EUR limit. The claimed amount matches the document (110.00 EUR).
+4,meal,60.00,APPROVED,The meal with client Omega Ltd is within the 80.00 EUR limit. The claimed amount matches the document (60.00 EUR).
+5,services,150.00,APPROVED,The purchase (services) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (150.00 EUR).
+6,meal,25.00,APPROVED,The meal is within the 30.00 EUR limit. The claimed amount matches the document (25.00 EUR).
+7,software,80.00,APPROVED,The purchase (software) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (80.00 EUR).
+8,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 23. Check which claim is valid and that it is paid only once.
+9,meal,95.00,REJECTED,"The meal with client Delta Ltd costs 95.00 EUR, over the 80.00 EUR limit for client meals."
+10,equipment,90.00,REJECTED,"The document contains only personal items (Wireless game controller, Video game, sports simulation), which the policy does not reimburse."
+11,services,60.00,MANUAL_REVIEW,The business purpose is not clear from 'misc'. Check with Milica what was bought and why.
+12,equipment,200.00,APPROVED,The purchase (equipment) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (200.00 EUR).
+13,transport,10.00,MANUAL_REVIEW,The claim is for 30.00 EUR but the document shows 10.00 EUR. Check with Ivan which amount is correct.
+14,software,49.00,APPROVED,The purchase (software) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (49.00 EUR).
+15,equipment,-20.00,MANUAL_REVIEW,This is a credit note for -20.00 EUR. Check which earlier claim it refers to and that the refund is booked.
+16,accommodation,115.00,APPROVED,The price per night is within the 120.00 EUR limit. The claimed amount matches the document (115.00 EUR).
+17,accommodation,140.00,APPROVED,The price per night is within the 120.00 EUR limit. The claimed amount matches the document (140.00 EUR).
+18,equipment,450.00,MANUAL_REVIEW,The purchase of 450.00 EUR is over the 200.00 EUR limit for automatic approval. Check that it was needed and agreed in advance.
+19,meal,24.80,APPROVED,The meal with client Muller GmbH is within the 80.00 EUR limit. The claimed amount matches the document (24.80 EUR).
+20,transport,14.00,APPROVED,The taxi ride has a clear business purpose. The claimed amount matches the document (14.00 EUR).
+21,services,40.00,MANUAL_REVIEW,The same document is also attached to claim 25. Check which claim is valid and that it is paid only once.
+22,accommodation,300.00,REJECTED,"The accommodation costs 150.00 EUR per night, over the 120.00 EUR limit."
+23,meal,18.00,MANUAL_REVIEW,The same document is also attached to claim 8. Check which claim is valid and that it is paid only once.
+24,transport,9.00,APPROVED,Public transport is always approved. The claimed amount matches the document (9.00 EUR).
+25,services,40.00,MANUAL_REVIEW,The same document is also attached to claim 21. Check which claim is valid and that it is paid only once.
+26,services,150.00,APPROVED,The purchase (services) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (150.00 EUR).
+27,services,100.00,APPROVED,The purchase (services) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (100.00 EUR).
+28,meal,40.00,REJECTED,"The meal costs 40.00 EUR, over the 30.00 EUR limit."
+29,other,45.00,MANUAL_REVIEW,The business purpose is not clear from 'Expenses'. Check with Vuk what was bought and why.
+30,equipment,530.00,MANUAL_REVIEW,The purchase of 530.00 EUR is over the 200.00 EUR limit for automatic approval. Check that it was needed and agreed in advance.
+31,services,35.00,APPROVED,The purchase (services) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (35.00 EUR).
+32,transport,12.00,APPROVED,Public transport is always approved. The claimed amount matches the document (12.00 EUR).
+33,transport,12.00,MANUAL_REVIEW,"The document shows a taxi ride on a Saturday at 03:10, a time when business meetings do not normally happen. Check the business purpose with Jelena."
+34,equipment,150.00,APPROVED,The purchase (equipment) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (150.00 EUR).
+35,software,-12.00,MANUAL_REVIEW,This is a credit note for -12.00 EUR. Check which earlier claim it refers to and that the refund is booked.
+36,services,120.00,APPROVED,The purchase (services) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (120.00 EUR).
+37,transport,59.90,APPROVED,Public transport is always approved. The claimed amount matches the document (59.90 EUR).
+38,software,12.00,APPROVED,The purchase (software) has a clear business purpose and is within the 200.00 EUR limit. The claimed amount matches the document (12.00 EUR).
+39,transport,30.00,APPROVED,Public transport is always approved. The claimed amount matches the document (30.00 EUR).
+40,meal,6.00,APPROVED,The meal is within the 30.00 EUR limit. The claimed amount matches the document (6.00 EUR).
