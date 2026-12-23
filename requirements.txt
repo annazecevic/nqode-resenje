@@ -3,3 +3,4 @@ python-dotenv
 pypdf
 pydantic
 pytest
+streamlit run app.py

@@ -24,6 +24,12 @@ python main.py
 It takes about 4 minutes because it waits between requests. To run the tests (no key
 needed): `python -m pytest`
 
+There is also a small page for looking through the results. It only reads `results.csv`:
+
+```
+streamlit run app.py
+```
+
 ## Model
 
 I used Gemini Flash-Lite (`gemini-flash-lite-latest`). It's free, 40 documents fit easily
@@ -45,6 +51,7 @@ easier to see why a claim was rejected.
 - `extractor.py` talks to Gemini
 - `policy.py` has the rules, and the limits are in `data/policy.json`
 - `main.py` connects everything and finds duplicate documents
+- `app.py` shows the results in the browser
 
 If Gemini is busy, the program waits and tries again. If it still doesn't work, the claim
 goes to manual review and the program continues. Answers are saved in `.cache/`, so running
@@ -72,7 +79,7 @@ a rule is broken, it's `REJECTED`. If something is missing or doesn't match, it'
 - Scanned PDFs and other currencies just go to manual review.
 
 With more time I would add reading of scanned documents, compare duplicates by seller and
-document number, and let the reviewer save the final decision.
+document number, and let the reviewer save the final decision on the results page.
 
 ## Checking that a change didn't break anything (bonus)
 
