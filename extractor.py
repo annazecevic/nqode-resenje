@@ -87,15 +87,19 @@ Client meal
 
 Business purpose
 Compare the description with the items, time, day and place on the document.
+- purpose_reason: write this first, as one short sentence in English. Name the evidence,
+  and if the document shows a day and time, say whether the stated activity normally
+  happens then.
 - CONTRADICTED: the document does not fit the description. Either different things were
-  bought, or the time or place makes the stated business reason implausible.
+  bought, or the day, time or place makes the stated reason implausible. Do not trust the
+  description over the document. Meetings and client visits do not normally happen in the
+  middle of the night. Early departures, dinners and weekend travel are normal.
 - UNCLEAR: neither the description nor the document says what was bought or why, for
   example only generic words.
 - CLEAR: everything else. A short description is enough when the item is an ordinary work
   expense, such as office equipment, a work tool, a working lunch or a business trip.
   Spelling mistakes do not matter. An unusual seller is not a contradiction. Do not
   compare the claimed amount here, the program checks it.
-- purpose_reason: one short sentence in English that names the evidence.
 
 currency is the ISO code. total is the final total on the document.
 
@@ -110,8 +114,13 @@ currency is the ISO code. total is the final total on the document.
 
 
 def _object(properties):
-    return {"type": "OBJECT", "properties": properties, "required": list(properties)}
-
+    names = list(properties)
+    return {
+        "type": "OBJECT",
+        "properties": properties,
+        "required": names,
+        "propertyOrdering": names,  # the reason is written before the verdict
+    }
 
 CATEGORY_NAMES = list(Category.__args__)
 RESPONSE_SCHEMA = _object({
